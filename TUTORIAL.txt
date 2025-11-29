@@ -1,0 +1,32 @@
+*HOW TO USE THE AUTOCLICKER*
+
+-open the .exe
+-typing f1 on your keyboard will enable the clicker, stopping the music and playing a short sound;
+-typing f2 on your keyboard will pause the clicker, starting the music again and playing a short sound;
+-typing f3 on your keyboard will close the app, stopping the music and playing a short sound.
+
+
+                ,---------------------------,
+                |  /---------------------\  |
+                | |                       | |
+                | |      AUTOCLICKER      | |
+                | |         BY            | |
+                | |       EDGAR           | |
+                | |                       | |
+                |  \_____________________/  |
+                |___________________________|
+                ,---\_____     []     _______/------,
+            /         /______________\           /|
+            /___________________________________ /  | ___
+            |                                   |   |    )
+            |  _ _ _                 [-------]  |   |   (
+            |  o o o                 [-------]  |  /    _)_
+            |__________________________________ |/     /  /
+        /-------------------------------------/|      ( )/
+    /-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/ /
+    /-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/ /
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                            
+AutoClicker - Actions and Keys:
+
+[F1] Start | [F2] Pause | [F3] Exit
