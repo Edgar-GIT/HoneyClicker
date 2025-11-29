@@ -41,7 +41,7 @@ A **fanmade autoclicker** inspired by the Roblox game **Bee Swarm Simulator**, f
 
 ### Prerequisites
 
-- Python 3.7 or higher
+- Python 3.1 or higher
 - Windows OS (uses `winsound` for audio)
 
 ### 1️⃣ Clone the Repository
